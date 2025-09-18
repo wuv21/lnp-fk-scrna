@@ -1,0 +1,13 @@
+﻿individual_tube_id,donor,pool_type,HTO_antibody
+A,ND502,Fractalkine LNP -pool,A0256
+B,ND502,LNP - pool,A0256
+C,ND502,No treatment - pool,A0256
+D,ND307,Fractalkine LNP -pool,A0257
+E,ND307,LNP - pool,A0257
+F,ND307,No treatment - pool,A0257
+G,ND602,Fractalkine LNP -pool,A0258
+H,ND602,LNP - pool,A0258
+I,ND602,No treatment - pool,A0258
+J,ND625,Fractalkine LNP -pool,A0259
+K,ND625,LNP - pool,A0259
+L,ND625,No treatment - pool,A0259
